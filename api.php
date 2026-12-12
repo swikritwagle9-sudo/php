@@ -22,9 +22,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 // POST request
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
-    $data = json_decode(file_get_contents("php://input"), true);
+    $data = file_get_contents("php://input");
 
-    echo "hello ". ($data['name'] ?? 'Unknown');
+    echo "hello ". $data;
     exit;
 }
 
