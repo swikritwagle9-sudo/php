@@ -24,11 +24,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $data = json_decode(file_get_contents("php://input"), true);
 
-    echo json_encode([
-        "success" => true,
-        "message" => "POST request received",
-        "received_data" => $data
-    ]);
+    echo "hello" + $data;
     exit;
 }
 
